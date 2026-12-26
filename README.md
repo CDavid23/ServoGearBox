@@ -9,3 +9,5 @@ To put the Top piece and Bottom piece together you have to slot 3M nuts into the
 
 
 No AI used
+I included all the separate part studios and the assembly.
+The Onshape link: https://cad.onshape.com/documents/185505dfd7db9911e8ef3c81/w/1fb880611b86517d8784efc3/e/56724fc101a4823f2463cfa4
