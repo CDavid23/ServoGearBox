@@ -1,6 +1,6 @@
 # ServoGearBox
 
-In this project I made a Gearbox for a servo motor.
+In this project I made a Gearbox for a servo motor that helps secure it to a neighboring axle and changes the torque.
 For this CAD model I had it going from a 47T gear to a 12T gear I already have that has a grub screw on it so i can attach it to an axle.
 To put the Top piece and Bottom piece together you have to slot 3M nuts into the slots.
 
